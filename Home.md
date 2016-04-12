@@ -1,6 +1,6 @@
 Welcome to the watertemp wiki!
 
-# Datasheets
+## Datasheets
 
 - [Electron pinout](https://raw.githubusercontent.com/spark/electron/master/docs/images/electron_pinout.png)
 - [STM32 controller on the Electron](https://docs.particle.io/assets/images/electron/schematics/stm32.png)
